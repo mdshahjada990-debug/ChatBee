@@ -1,0 +1,6 @@
+{
+  "name": "ChatBee",
+  "description": "Real-time end-to-end encrypted messaging, HD & group voice/video calls, screen sharing, 24h status stories, channels, communities, Gemini AI assistant, live location, and encrypted file vault powered by Firebase.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
